@@ -1,0 +1,4 @@
+$ sudo cp cert.pem chain.pem
+$ sudo nextcloud.enable-https custom cert.pem key.pem chain.pem 
+Installing custom certificate... done
+Restarting apache... done
